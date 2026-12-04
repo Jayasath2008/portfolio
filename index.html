@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KAUSHAL — 3D Printed T-Shirts Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Decorative Mint & Emerald Shapes -->
+  <div class="bg-blob blob-1" aria-hidden="true"></div>
+  <div class="bg-blob blob-2" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-badge">3D</span>
+        <span>KAUSHAL</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="#collection">3D Tees</a>
+        <a href="#sizes-guide">Sizes (L / XL / XXL)</a>
+        <a href="#order-box">WhatsApp Order</a>
+      </nav>
+
+      <a
+        href="https://wa.me/94742984116?text=Hello%20KAUSHAL%2C%20I%20would%20like%20to%20order%20printed%20t-shirts."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="wa-btn wa-btn-sm"
+        id="header-wa-link"
+      >
+        <span>💬 WhatsApp: 0742984116</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="hero-copy anim-fade-up">
+          <div class="hero-pill">🌿 Fresh Drops • Printed Streetwear</div>
+          <h1 class="hero-title">
+            <span>KAUSHAL</span> 3D Printed T-Shirts.
+          </h1>
+          <p class="hero-subtitle">
+            Bold custom prints, crisp cotton comfort, and interactive 3D showcase cards. Filter by <strong>L, XL, XXL</strong> and order directly on WhatsApp in one tap.
+          </p>
+
+          <div class="hero-cta-row">
+            <a
+              href="https://wa.me/94742984116?text=Hello%20KAUSHAL%2C%20I%20want%20to%20chat%20about%20printed%20t-shirts."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="wa-btn wa-btn-lg"
+              id="hero-wa-link"
+            >
+              <span>💬 Chat on WhatsApp • 0742984116</span>
+            </a>
+            <a href="#collection" class="outline-green-btn">Explore 3D Tees ↓</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <strong>3D</strong>
+              <span>Tilt &amp; Depth View</span>
+            </div>
+            <div class="metric-card">
+              <strong>L • XL • XXL</strong>
+              <span>All Sizes Ready</span>
+            </div>
+            <div class="metric-card">
+              <strong>0742984116</strong>
+              <span>Direct WhatsApp</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Hero Showcase Tee -->
+        <div class="hero-3d-stage anim-float">
+          <div class="tee-3d-card" id="hero-3d-tee">
+            <div class="tee-3d-tag">3D PRINT EDITION</div>
+            <svg viewBox="0 0 280 250" class="hero-tee-svg" aria-label="3D Printed T-Shirt Preview">
+              <defs>
+                <linearGradient id="teeBodyGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#ffffff" />
+                  <stop offset="55%" stop-color="#ecfdf5" />
+                  <stop offset="100%" stop-color="#bbf7d0" />
+                </linearGradient>
+                <linearGradient id="printGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#16a34a" />
+                  <stop offset="100%" stop-color="#059669" />
+                </linearGradient>
+              </defs>
+              <!-- Shadow -->
+              <ellipse cx="140" cy="224" rx="82" ry="12" fill="rgba(21, 128, 61, 0.18)" />
+              <!-- T-Shirt Silhouette -->
+              <path
+                d="M86 38 L114 24 Q140 38 166 24 L194 38 L244 74 L216 112 L192 94 L192 204 Q192 212 184 212 L96 212 Q88 212 88 204 L88 94 L64 112 L36 74 Z"
+                fill="url(#teeBodyGrad)"
+                stroke="#16a34a"
+                stroke-width="3"
+                stroke-linejoin="round"
+              />
+              <!-- Collar -->
+              <path d="M114 24 Q140 46 166 24" fill="none" stroke="#15803d" stroke-width="3.5" stroke-linecap="round" />
+              <!-- 3D Graphic Print on Chest -->
+              <polygon points="140,74 176,102 162,148 118,148 104,102" fill="url(#printGrad)" opacity="0.92" />
+              <polygon points="140,86 164,105 153,138 127,138 116,105" fill="#ffffff" opacity="0.22" />
+              <text x="140" y="120" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800" letter-spacing="2">KAUSHAL</text>
+              <text x="140" y="168" text-anchor="middle" fill="#14532d" font-size="10" font-weight="700" letter-spacing="1.5">3D PRINT SERIES</text>
+            </svg>
+            <div class="tee-3d-caption">Move cursor over 3D Tee • Sizes L / XL / XXL</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search, Size Filter & 3D T-Shirt Catalog -->
+    <section id="collection" class="section container">
+      <div class="catalog-panel">
+        <span class="eyebrow">KAUSHAL PRINTED COLLECTION</span>
+        <h2 class="section-heading">Find Your 3D Printed T-Shirt</h2>
+        <p class="section-sub">
+          Search by design name or filter by size (<strong>L, XL, XXL</strong>). Select multiple tees and order straight on WhatsApp (<strong>0742984116</strong>).
+        </p>
+
+        <!-- Search Bar -->
+        <div class="search-row">
+          <input
+            type="search"
+            id="search-input"
+            class="search-field"
+            placeholder="🔍 Search printed tees (e.g. Emerald Wave, Mint Prism, XXL)..."
+            aria-label="Search printed t-shirts"
+          />
+          <button type="button" id="reset-filters-btn" class="outline-green-btn btn-sm">Reset</button>
+        </div>
+
+        <!-- Size Filter Buttons -->
+        <div class="size-toolbar" role="group" aria-label="Filter by T-Shirt Size">
+          <span class="size-label">Filter Size:</span>
+          <button type="button" class="size-chip active" data-size="ALL">All</button>
+          <button type="button" class="size-chip" data-size="L">L</button>
+          <button type="button" class="size-chip" data-size="XL">XL</button>
+          <button type="button" class="size-chip" data-size="XXL">XXL</button>
+        </div>
+
+        <div class="result-meta">
+          <span id="results-count">Showing 6 printed t-shirts</span>
+          <span id="active-size-badge">Size: ALL</span>
+        </div>
+      </div>
+
+      <!-- 3D T-Shirt Cards Grid -->
+      <div class="tee-grid" id="tee-grid">
+        <!-- Tee 1 -->
+        <article
+          class="tee-card tilt-card"
+          data-name="Emerald Wave 3D Tee"
+          data-sizes="L,XL,XXL"
+          data-price="Rs. 2,450"
+          data-desc="Vibrant emerald & mint 3D wave graphic print on breathable heavy cotton. Great fit for casual & street wear."
+        >
+          <div class="card-top-bar">
+            <span class="green-tag">3D Print</span>
+            <span class="price-pill">Rs. 2,450</span>
+          </div>
+
+          <div class="tee-art-box">
+            <svg viewBox="0 0 220 140" class="card-tee-svg" aria-hidden="true">
+              <path d="M68 20 L88 10 Q110 22 132 10 L152 20 L188 46 L168 72 L150 58 L150 128 L70 128 L70 58 L52 72 L32 46 Z" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+              <path d="M84 68 Q110 46 136 68 T136 96 Q110 78 84 96 Z" fill="#22c55e" opacity="0.85"/>
+              <text x="110" y="114" text-anchor="middle" fill="#14532d" font-size="9" font-weight="800">EMERALD WAVE</text>
+            </svg>
+          </div>
+
+          <h3>Emerald Wave 3D Tee</h3>
+          <p class="sizes-text"><strong>Available Sizes:</strong> L • XL • XXL</p>
+          <p class="card-desc">Vibrant emerald &amp; mint 3D wave graphic print on soft breathable cotton.</p>
+
+          <div class="size-picker-mini">
+            <label>
+              Size:
+              <select class="item-size-select" aria-label="Select size for Emerald Wave 3D Tee">
+                <option value="L">L</option>
+                <option value="XL" selected>XL</option>
+                <option value="XXL">XXL</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="card-btn-row">
+            <button type="button" class="select-tee-btn">Select Tee</button>
+            <button type="button" class="preview-tee-btn">3D View</button>
+          </div>
+        </article>
+
+        <!-- Tee 2 -->
+        <article
+          class="tee-card tilt-card"
+          data-name="Mint Prism Oversized Tee"
+          data-sizes="L,XL"
+          data-price="Rs. 2,600"
+          data-desc="Geometric 3D prism print in fresh mint and forest green tones with relaxed shoulder drape."
+        >
+          <div class="card-top-bar">
+            <span class="green-tag">3D Prism</span>
+            <span class="price-pill">Rs. 2,600</span>
+          </div>
+
+          <div class="tee-art-box">
+            <svg viewBox="0 0 220 140" class="card-tee-svg" aria-hidden="true">
+              <path d="M68 20 L88 10 Q110 22 132 10 L152 20 L188 46 L168 72 L150 58 L150 128 L70 128 L70 58 L52 72 L32 46 Z" fill="#f0fdf4" stroke="#15803d" stroke-width="2.5"/>
+              <polygon points="110,44 136,72 110,100 84,72" fill="#16a34a" opacity="0.88"/>
+              <polygon points="110,54 126,72 110,90 94,72" fill="#86efac"/>
+              <text x="110" y="115" text-anchor="middle" fill="#14532d" font-size="9" font-weight="800">MINT PRISM</text>
+            </svg>
+          </div>
+
+          <h3>Mint Prism Oversized Tee</h3>
+          <p class="sizes-text"><strong>Available Sizes:</strong> L • XL</p>
+          <p class="card-desc">Geometric 3D prism artwork in fresh mint and forest green shades.</p>
+
+          <div class="size-picker-mini">
+            <label>
+              Size:
+              <select class="item-size-select" aria-label="Select size for Mint Prism Oversized Tee">
+                <option value="L">L</option>
+                <option value="XL" selected>XL</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="card-btn-row">
+            <button type="button" class="select-tee-btn">Select Tee</button>
+            <button type="button" class="preview-tee-btn">3D View</button>
+          </div>
+        </article>
+
+        <!-- Tee 3 -->
+        <article
+          class="tee-card tilt-card"
+          data-name="Forest Grid 3D Print Tee"
+          data-sizes="XL,XXL"
+          data-price="Rs. 2,550"
+          data-desc="3D perspective grid and bold KAUSHAL print crafted for everyday comfort and sharp style."
+        >
+          <div class="card-top-bar">
+            <span class="green-tag">3D Grid</span>
+            <span class="price-pill">Rs. 2,550</span>
+          </div>
+
+          <div class="tee-art-box">
+            <svg viewBox="0 0 220 140" class="card-tee-svg" aria-hidden="true">
+              <path d="M68 20 L88 10 Q110 22 132 10 L152 20 L188 46 L168 72 L150 58 L150 128 L70 128 L70 58 L52 72 L32 46 Z" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+              <rect x="84" y="48" width="52" height="46" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+              <line x1="84" y1="64" x2="136" y2="64" stroke="#16a34a" stroke-width="1.5"/>
+              <line x1="84" y1="80" x2="136" y2="80" stroke="#16a34a" stroke-width="1.5"/>
+              <text x="110" y="114" text-anchor="middle" fill="#14532d" font-size="9" font-weight="800">FOREST GRID</text>
+            </svg>
+          </div>
+
+          <h3>Forest Grid 3D Print Tee</h3>
+          <p class="sizes-text"><strong>Available Sizes:</strong> XL • XXL</p>
+          <p class="card-desc">3D perspective grid graphic with crisp white &amp; green contrast.</p>
+
+          <div class="size-picker-mini">
+            <label>
+              Size:
+              <select class="item-size-select" aria-label="Select size for Forest Grid 3D Print Tee">
+                <option value="XL" selected>XL</option>
+                <option value="XXL">XXL</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="card-btn-row">
+            <button type="button" class="select-tee-btn">Select Tee</button>
+            <button type="button" class="preview-tee-btn">3D View</button>
+          </div>
+        </article>
+
+        <!-- Tee 4 -->
+        <article
+          class="tee-card tilt-card"
+          data-name="Leaf Pulse Street Tee"
+          data-sizes="L,XXL"
+          data-price="Rs. 2,400"
+          data-desc="Dynamic 3D botanical pulse print on soft combed cotton with fade-resistant ink."
+        >
+          <div class="card-top-bar">
+            <span class="green-tag">Street Print</span>
+            <span class="price-pill">Rs. 2,400</span>
+          </div>
+
+          <div class="tee-art-box">
+            <svg viewBox="0 0 220 140" class="card-tee-svg" aria-hidden="true">
+              <path d="M68 20 L88 10 Q110 22 132 10 L152 20 L188 46 L168 72 L150 58 L150 128 L70 128 L70 58 L52 72 L32 46 Z" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.5"/>
+              <circle cx="110" cy="72" r="24" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+              <circle cx="110" cy="72" r="12" fill="#16a34a"/>
+              <text x="110" y="114" text-anchor="middle" fill="#14532d" font-size="9" font-weight="800">LEAF PULSE</text>
+            </svg>
+          </div>
+
+          <h3>Leaf Pulse Street Tee</h3>
+          <p class="sizes-text"><strong>Available Sizes:</strong> L • XXL</p>
+          <p class="card-desc">Layered 3D ring &amp; leaf pulse graphic in fresh green tones.</p>
+
+          <div class="size-picker-mini">
+            <label>
+              Size:
+              <select class="item-size-select" aria-label="Select size for Leaf Pulse Street Tee">
+                <option value="L" selected>L</option>
+                <option value="XXL">XXL</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="card-btn-row">
+            <button type="button" class="select-tee-btn">Select Tee</button>
+            <button type="button" class="preview-tee-btn">3D View</button>
+          </div>
+        </article>
+
+        <!-- Tee 5 -->
+        <article
+          class="tee-card tilt-card"
+          data-name="KAUSHAL Core 3D Emblem Tee"
+          data-sizes="L,XL,XXL"
+          data-price="Rs. 2,700"
+          data-desc="Signature KAUSHAL 3D emblem printed tee available across L, XL, and XXL sizes."
+        >
+          <div class="card-top-bar">
+            <span class="green-tag">Signature</span>
+            <span class="price-pill">Rs. 2,700</span>
+          </div>
+
+          <div class="tee-art-box">
+            <svg viewBox="0 0 220 140" class="card-tee-svg" aria-hidden="true">
+              <path d="M68 20 L88 10 Q110 22 132 10 L152 20 L188 46 L168 72 L150 58 L150 128 L70 128 L70 58 L52 72 L32 46 Z" fill="#ffffff" stroke="#15803d" stroke-width="2.5"/>
+              <rect x="82" y="52" width="56" height="40" rx="10" fill="#16a34a"/>
+              <text x="110" y="76" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="800">KAUSHAL</text>
+              <text x="110" y="114" text-anchor="middle" fill="#14532d" font-size="9" font-weight="800">3D EMBLEM</text>
+            </svg>
+          </div>
+
+          <h3>KAUSHAL Core 3D Emblem Tee</h3>
+          <p class="sizes-text"><strong>Available Sizes:</strong> L • XL • XXL</p>
+          <p class="card-desc">Bold emblem print showcasing the KAUSHAL brand in high-density ink.</p>
+
+          <div class="size-picker-mini">
+            <label>
+              Size:
+              <select class="item-size-select" aria-label="Select size for KAUSHAL Core 3D Emblem Tee">
+                <option value="L">L</option>
+                <option value="XL" selected>XL</option>
+                <option value="XXL">XXL</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="card-btn-row">
+            <button type="button" class="select-tee-btn">Select Tee</button>
+            <button type="button" class="preview-tee-btn">3D View</button>
+          </div>
+        </article>
+
+        <!-- Tee 6 -->
+        <article
+          class="tee-card tilt-card"
+          data-name="Jade Horizon 3D Graphic Tee"
+          data-sizes="L,XL,XXL"
+          data-price="Rs. 2,500"
+          data-desc="Modern 3D layered horizon print on breathable white &amp; mint fabric for all-day wear."
+        >
+          <div class="card-top-bar">
+            <span class="green-tag">3D Graphic</span>
+            <span class="price-pill">Rs. 2,500</span>
+          </div>
+
+          <div class="tee-art-box">
+            <svg viewBox="0 0 220 140" class="card-tee-svg" aria-hidden="true">
+              <path d="M68 20 L88 10 Q110 22 132 10 L152 20 L188 46 L168 72 L150 58 L150 128 L70 128 L70 58 L52 72 L32 46 Z" fill="#ffffff" stroke="#16a34a" stroke-width="2.5"/>
+              <path d="M82 88 L104 56 L122 78 L138 62 L138 92 L82 92 Z" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
+              <text x="110" y="114" text-anchor="middle" fill="#14532d" font-size="9" font-weight="800">JADE HORIZON</text>
+            </svg>
+          </div>
+
+          <h3>Jade Horizon 3D Graphic Tee</h3>
+          <p class="sizes-text"><strong>Available Sizes:</strong> L • XL • XXL</p>
+          <p class="card-desc">Layered 3D mountain &amp; horizon print in crisp green and white.</p>
+
+          <div class="size-picker-mini">
+            <label>
+              Size:
+              <select class="item-size-select" aria-label="Select size for Jade Horizon 3D Graphic Tee">
+                <option value="L">L</option>
+                <option value="XL" selected>XL</option>
+                <option value="XXL">XXL</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="card-btn-row">
+            <button type="button" class="select-tee-btn">Select Tee</button>
+            <button type="button" class="preview-tee-btn">3D View</button>
+          </div>
+        </article>
+      </div>
+
+      <p id="no-results-msg" class="empty-msg" hidden>
+        No matching printed t-shirts found. Try another keyword or size (L, XL, XXL).
+      </p>
+    </section>
+
+    <!-- Size Info Strip -->
+    <section id="sizes-guide" class="section container">
+      <div class="size-guide-box">
+        <div>
+          <span class="eyebrow">SIZE &amp; FIT</span>
+          <h2>L • XL • XXL Comfortable Fit</h2>
+          <p>Select one or multiple t-shirts above — your chosen items and sizes automatically fill into the WhatsApp order box below.</p>
+        </div>
+        <div class="size-pills-row">
+          <span class="size-badge-lg">L — Classic Fit</span>
+          <span class="size-badge-lg">XL — Relaxed Fit</span>
+          <span class="size-badge-lg">XXL — Extra Roomy</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WhatsApp Checkout Box -->
+    <section id="order-box" class="section container">
+      <div class="order-card">
+        <div>
+          <span class="eyebrow">DIRECT WHATSAPP CHECKOUT • 0742984116</span>
+          <h2>Buy Selected T-Shirts via WhatsApp</h2>
+          <p>
+            Click <strong>Buy on WhatsApp</strong> to open Kaushal's WhatsApp chat (<strong>0742984116</strong>) directly with your selected printed t-shirts and sizes ready to send.
+          </p>
+        </div>
+
+        <form id="whatsapp-order-form" class="order-form">
+          <textarea
+            id="order-summary-textarea"
+            rows="4"
+            placeholder="Select t-shirts above or type your order here (e.g. Emerald Wave 3D Tee — Size XL)..."
+          ></textarea>
+          <input
+            type="text"
+            id="buyer-details-input"
+            placeholder="Your Name, Qty &amp; Delivery City / Address"
+          />
+          <div class="order-btn-group">
+            <button type="submit" class="wa-btn wa-btn-lg" id="form-buy-wa-btn">
+              <span>💬 Buy on WhatsApp (0742984116)</span>
+            </button>
+            <button type="button" class="outline-green-btn" id="clear-order-btn">Clear Selection</button>
+          </div>
+          <p id="order-status-msg" class="status-msg" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Multi-Select Buy Bar -->
+  <div class="floating-cart-bar" id="floating-cart-bar" hidden>
+    <div class="container floating-cart-inner">
+      <div class="floating-cart-info">
+        <strong id="cart-count-label">0 tees selected</strong>
+        <span id="cart-items-preview"></span>
+      </div>
+      <div class="floating-cart-actions">
+        <button type="button" id="floating-clear-btn" class="outline-green-btn btn-sm">Clear</button>
+        <button type="button" id="floating-buy-wa-btn" class="wa-btn wa-btn-sm">
+          <span>💬 Buy on WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer container">
+    <p>© <span id="year"></span> <strong>KAUSHAL</strong> • 3D Printed T-Shirts • WhatsApp: <span id="footer-wa-num">0742984116</span></p>
+  </footer>
+
+  <!-- 3D Preview Modal -->
+  <div class="modal-backdrop" id="tee-modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-tee-title">
+      <button type="button" class="modal-close-btn" id="close-tee-modal" aria-label="Close preview">✕</button>
+      <span class="green-tag" id="modal-tee-tag"></span>
+      <h3 id="modal-tee-title"></h3>
+      <p class="modal-price-line" id="modal-tee-price"></p>
+      <p class="modal-sizes-line" id="modal-tee-sizes"></p>
+      <p id="modal-tee-desc"></p>
+      <div class="modal-btn-row">
+        <button type="button" class="outline-green-btn btn-sm" id="modal-select-btn">Select Tee</button>
+        <button type="button" class="wa-btn wa-btn-sm" id="modal-buy-wa-btn">
+          <span>💬 Buy on WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
